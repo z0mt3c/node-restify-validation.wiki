@@ -4,7 +4,7 @@ Welcome to the node-restify-validation wiki!
 
 some description
 
-## restify validation list
+## validation list
 
 list of validations
 
